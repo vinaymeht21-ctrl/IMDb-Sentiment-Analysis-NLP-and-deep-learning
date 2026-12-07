@@ -1,0 +1,6 @@
+streamlit==1.68.0
+tensorflow==2.22.0
+numpy
+scikit-learn==1.7.2
+joblib==1.5.3
+nltk==3.9.2
